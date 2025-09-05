@@ -1,0 +1,8 @@
+Cual es el punto mas debil de PGP?
+reside en el factor humano y la gestión de claves, ya que la seguridad es tan fuerte como el eslabón más débil de su implementación
+
+Cuándo es conveniente utilizar solamente cifrado simétrico?
+cuando la velocidad y la eficiencia son prioritarias
+
+En qué consiste el ciclo de vida del desarrollo de software seguro (etapa por etapa)?
+integra la seguridad en cada fase del desarrollo de software, desde la planificación inicial hasta el mantenimiento, para mitigar los riesgos de vulnerabilidades.
